@@ -4,6 +4,7 @@ const App = (() => {
   let weeks = [];
   let selectedKey = null;
   let atlCtl = [];
+  let currentTab = 'dashboard';
 
   // Lee el índice de semanas desde data/index.json
   // Si no existe, intenta descubrir archivos por convención de nombre
@@ -19,6 +20,9 @@ const App = (() => {
       if (res.ok) {
         const idx = await res.json();
         filenames = idx.files || [];
+        const contestFiles = idx.contests || [];
+        await Contests.loadContests(contestFiles);
+        Contests.renderContestList();
       }
     } catch (_) {}
 
@@ -102,5 +106,14 @@ const App = (() => {
   // Arranca
   document.addEventListener('DOMContentLoaded', loadAllWeeks);
 
-  return { selectWeek, loadAllWeeks };
+  function switchTab(tab) {
+    currentTab = tab;
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.tab === tab);
+    });
+    document.getElementById('tab-dashboard').style.display = tab === 'dashboard' ? '' : 'none';
+    document.getElementById('tab-contests').style.display = tab === 'contests' ? '' : 'none';
+  }
+
+  return { selectWeek, loadAllWeeks, switchTab };
 })();

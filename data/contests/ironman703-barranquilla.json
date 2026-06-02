@@ -1,0 +1,784 @@
+{
+  "id": "ironman703-barranquilla-2026",
+  "name": "Ironman 70.3 Barranquilla",
+  "date": "2026-11-15",
+  "type": "triathlon",
+  "subtype": "70.3",
+  "location": "Barranquilla, Colombia",
+  "notes": "Carrera A de temporada",
+  "routes": {
+    "swim": {
+      "athlete": {
+        "id": 152539968,
+        "username": null,
+        "resource_state": 2,
+        "firstname": "IRONMAN Latin",
+        "lastname": "America Admin",
+        "bio": null,
+        "city": "Tampa",
+        "state": "Florida",
+        "country": "United States",
+        "sex": "M",
+        "premium": true,
+        "summit": true,
+        "created_at": "2024-11-20T20:07:10Z",
+        "updated_at": "2026-05-30T00:35:25Z",
+        "badge_type_id": 1,
+        "profile_medium": "avatar/athlete/medium.png",
+        "profile": "avatar/athlete/large.png",
+        "friend": null,
+        "follower": null
+      },
+      "description": "",
+      "distance": 1913.2625978729393,
+      "elevation_gain": 15.0,
+      "id": 3428234552322698140,
+      "id_str": "3428234552322698140",
+      "map": {
+        "id": "r3428234552322698140",
+        "summary_polyline": "mhobAvfygMJxb@}_@iRf\\oQ",
+        "resource_state": 3,
+        "polyline": "mhobAvfygMJxb@}_@iRf\\oQ"
+      },
+      "map_urls": {
+        "url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/EMS34UFKUC4FW2SFLAUYNKGNC3CA5P4I34MVBTLUSEZRUAUSW4ADO74PAD7O3LS2EZJ4ETQUIUI5QKMJH5IT74D3E2J33EEGZ3NJS3A=",
+        "retina_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/MNQDZTYY723SKSM4CBRYVWPJLVM2N6JAA2NSBMDFCSVUHKNSLSRVFZP6EE4WZCI7NSRAVFMXL6UDVITS3KM7FRWRAA2C4VRQUSYBE6Q=",
+        "light_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/MNQDZTYY723SKSM4CBRYVWPJLVM2N6JAA2NSBMDFCSVUHKNSLSRVFZP6EE4WZCI7NSRAVFMXL6UDVITS3KM7FRWRAA2C4VRQUSYBE6Q=",
+        "dark_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/JJFBAZQTE7LCXPR4GKOJCP6EQ3DVZ6T5AW3SV6YE4KDJZIPHDG7O6GEWTF3EIFDZSCWGUCHUZENUL25XRUF5AV7VGMDNC7DYP3YERYI="
+      },
+      "name": "IRONMAN 70.3 Barranquilla_Swim",
+      "private": false,
+      "resource_state": 3,
+      "starred": true,
+      "sub_type": 1,
+      "created_at": "2025-11-25T03:10:25Z",
+      "updated_at": "2025-11-25T05:20:20Z",
+      "timestamp": 1764040225,
+      "type": 2,
+      "estimated_moving_time": 2316,
+      "waypoints": [],
+      "segments": []
+    },
+    "bike": {
+      "athlete": {
+        "id": 152539968,
+        "username": null,
+        "resource_state": 2,
+        "firstname": "IRONMAN Latin",
+        "lastname": "America Admin",
+        "bio": null,
+        "city": "Tampa",
+        "state": "Florida",
+        "country": "United States",
+        "sex": "M",
+        "premium": true,
+        "summit": true,
+        "created_at": "2024-11-20T20:07:10Z",
+        "updated_at": "2026-05-30T00:35:25Z",
+        "badge_type_id": 1,
+        "profile_medium": "avatar/athlete/medium.png",
+        "profile": "avatar/athlete/large.png",
+        "friend": null,
+        "follower": null
+      },
+      "description": "",
+      "distance": 90169.41858025712,
+      "elevation_gain": 1042.6,
+      "id": 3428204476461959520,
+      "id_str": "3428204476461959520",
+      "map": {
+        "id": "r3428204476461959520",
+        "summary_polyline": "_xobAn|xgM|m@g_@zjAcgAlInDrP_G`A~ElW~i@vAxQlJnMnNjx@Df[yF|c@hP|EzA|AJrShNlSl@lLfVpRxO|WpEbAja@_GzIb@dcCrrAvoAdJbGjB|ItG~^xi@xHpDdKH|eA_[jI}@~}@sBfh@lNzJA~JiFj^wd@vMaq@zYuS~Lq[hi@wX``A{Y|IeHxkAo_C`Zyp@pG}ZtEqHdKqD|jCs\\hh@uIvTyH~NkL`]kl@xYqn@fk@qxAlA}LuFex@lFbx@y@nLuk@hyA_m@lmAmK`OgVpO{KzCkh@vI}jCp\\}JnDqDvEwHp]oZpq@gmA|aCaHdEobAf[eg@tWuMn\\cWxO}BdEqH`g@wCzGc^vc@oF~CoKn@ye@eNsbAxA{I~@ohAn[sGScGsBac@um@cLyGotA{KsaC_rAuJs@oa@`G}EgAmPmXkUmQ_A{MwMgRKqSqBqBwOwExFyc@Ca[oNqx@oJsMy@qOmXkl@wAkHTaMrHof@vh@_|@tsAohA~S}M`d@cTi[s]|t@ox@lToNrMeCfOuOdDqAhYpKvMyFjDLv@{CgBg@sBxCuM|EuT}J_HVgStNs@~BoHhB{ThNuo@rp@qGpK}@zF_QtNi@gCaBdA",
+        "resource_state": 3,
+        "polyline": "_xobAn|xgMrB_AdCyAnBwA~A}@tSiMvHuEdAw@zjAcgAlAr@rAj@v@RrBz@`BoAbGmB`Ac@jC]TdAJdANp@Nb@f@z@h@lAfBlExBxE~@|BxKnT\\hAPxA@rEDbBLnAPl@l@vAVZ~BdC~@|@l@t@TZb@dARt@RfA~Jvk@n@lEVfAd@|DF~AKzF[lJQxAw@nEiClQG|@HhBGZa@l@EXFXJP`@HPAbFxAlAZlBj@hA`@l@d@l@v@XdAFr@?Po@nJ@l@Ft@Nr@Tj@hAfBdJpLb@fAPfAMlCAl@Bj@Fl@^nAp@fA\\b@~QvMv@l@n@t@`@t@`HtNf@|@Xb@t@t@l@b@pAb@p@PlAL~AMlHaAtQwCfBW`D?r@FdCZp@PvAj@nFvC~R`LzOtIjLvGhMhInFbCdFfClc@fVtCnAp@Pv@HnQnA~OhAlTtAnGh@~Jn@fBb@zCfAdBt@tDvC`AfAhBdCdStZhEjGdApAn@j@tA~@zAj@vAX`BRvAF|A?lBQfBc@nHsB`JuBrBa@nJqDfXmIvEoArCc@vDYpY[rRu@jKi@lCFjAFnAP|Bh@vT`H`F`BrBd@tAP~ADrBGpAQ|A[|@Yv@c@fAs@bB{AbLeNdCmDlK{Mr@gAv@kB\\}@VgAfAiG`BoK~@}Ij@eDZoAv@aBt@qAf@i@lBqAnAs@nCaAnDwArAgAvBsBr@}@z@yA\\_AtEuPb@y@jBgC|@w@tBoA|BiArI}C`Ac@r@]nOcJ|@a@bCaAbVuHjKoCbM{DnFaB~@]x@WpBgA|AgAjAgA`AmApAsB|FwLlHcNhAsB`GaNpKsTbCuEdOi[|J{Pt@yA~@wBzDcKlFoLvJmSn@cCvD}Rh@{Bf@yAl@gAx@oAdA_AlCwAtAk@`Dm@nWcD`Jq@lC]jFwArCc@hKyAfa@oFrB[bVwCpHg@`D]bA[fHyAjG}@xG_AvKaBbFmA~DqArGyCpCiBzC{B`BqAnBsBpBeC|BaDpC_FjJmRrEuHx@_BpAsDfBeEfCkFhLyUr@qA`EwJzEqMpLeZvPac@ZoAXsBTyC@_BMoCuEkm@GiEI?FxEfBxR|Bn]DbBSvCk@rDuk@hyAiKvSiF|KcDlIqGzKuKlT_DbFmF|GuHfGqLhGoEvAkEbAeRlCaInA}HzAeA\\sMbAoPpBob@zFcXvDoFrAiNnAkWbDiDr@sEzBmAdAcBpCqArEeF|VaRx`@mGvO{LfT{[rp@gKfUwOpZoEfIaHdEsm@vQ{SnHgSbLaItC{HzEmCfE}C~KiDfIaFpEoHrCqFrD}BdEo@bEqBvOoCdPwCzGc^vc@oF~CaFr@mDCye@eNkH]o\\tAw[`@{I~@aa@~L}VhHoNdDsGS{Ba@gCqA}EqF{GeKgS}YcFyD_E_BgEw@m`AwGsHc@eCg@ms@i_@il@_]{_@uSaEs@sD?oa@`GqBSkBu@?@iAq@w@uA?@oHqO{BuC_SsNkAyAQu@]_CJsC[qCuJkMaB{C[oEl@_I]aC?@iAwAg@[eMsDc@?a@OKU?@GWDYb@m@DUGiBDeA|DcWToBXgILcHEyAe@{DYoAa@qCoCePmGm^U{@c@cA?@gAyAoBkBaBoBq@{AQk@Iy@?@ImC?yDSeBsO_\\aFoLw@{Aa@wAu@sEOoBJwDXyChC_Rx@sGnB{J|DkI~DyGdP}WnGwJbCcDfq@ol@bOsKhQkN~S}M`d@cT}JiKqGaHuDqEgAi@?@Bm@\\s@|CuEnJmJxAcB|]k^xAgBlDeC~NiJfD}@bAW|Bo@TAr@B^C?@b@[FONu@h@s@tHmGjBqBjBw@x@YdADpBt@pCrAnHfDtBdAxARbBOvCsAdAs@`Bw@r@i@~@Gx@Pp@Bt@g@N_AMs@g@[_AKm@Tk@`BY`@uEdCmAh@}@f@sBDwBu@kFkCoGuCaAe@qAQgB?eBh@}OlMmAN[VUn@?b@]j@oHhBaCpAyPvKiOtOoClCiK`LeLdLkAfAyAzBaBpCYZ{@fBMv@GhBIh@]n@_QtNi@gCaBdA"
+      },
+      "map_urls": {
+        "url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/SU5PREMHI5PLCJQUE2D4KJEZOGFPMIBAN77PQMWFBAOECGFPHCM6U7ANRZF4H5OEVJPPF3AAWVZJKLR2QDG5XUPII6QYT5PBJPWMDUI=",
+        "retina_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/73OKUXJ6ATKKJSUW4GCJOAIB5X7V45YIPQKASNT64G27V54BTIFO6ZTGHI65SJ7XMZHH35CYIQVZKZXPTCOA5XLOLNOU5VG5JAS4XRQ=",
+        "light_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/73OKUXJ6ATKKJSUW4GCJOAIB5X7V45YIPQKASNT64G27V54BTIFO6ZTGHI65SJ7XMZHH35CYIQVZKZXPTCOA5XLOLNOU5VG5JAS4XRQ=",
+        "dark_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/Z7SEXIONRZBR3QYT26QTYP3BIORHVZ3IL25PUUC7ZVCUXHTGSSMXY3MBOD24OX2YTGJWEQ7V6G7YBENAOAWWGFE2ZTT3VIZKDUOGR4I="
+      },
+      "name": "IRONMAN 70.3 Barranquilla_Bike",
+      "private": false,
+      "resource_state": 3,
+      "starred": true,
+      "sub_type": 1,
+      "created_at": "2025-11-25T03:56:15Z",
+      "updated_at": "2025-11-25T05:07:44Z",
+      "timestamp": 1764042975,
+      "type": 1,
+      "estimated_moving_time": 11682,
+      "waypoints": [],
+      "segments": [
+        {
+          "id": 12438461,
+          "resource_state": 2,
+          "name": "Playa - las flores",
+          "activity_type": "Ride",
+          "distance": 3703.1,
+          "average_grade": 0.1,
+          "maximum_grade": 1.5,
+          "elevation_high": 7.0,
+          "elevation_low": 3.8,
+          "start_latlng": [11.031406, -74.859464],
+          "end_latlng": [11.038436, -74.828033],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": "Barranquilla",
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 19940643,
+          "resource_state": 2,
+          "name": "Malambo v\u00eda nueva",
+          "activity_type": "Ride",
+          "distance": 6454.6,
+          "average_grade": -0.7,
+          "maximum_grade": 4.6,
+          "elevation_high": 139.8,
+          "elevation_low": 80.6,
+          "start_latlng": [10.85532, -74.82512],
+          "end_latlng": [10.827023, -74.779628],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 21064283,
+          "resource_state": 2,
+          "name": "La Ballena Willy ",
+          "activity_type": "Ride",
+          "distance": 1575.6,
+          "average_grade": 1.0,
+          "maximum_grade": 4.7,
+          "elevation_high": 54.0,
+          "elevation_low": 36.4,
+          "start_latlng": [10.974455, -74.892438],
+          "end_latlng": [10.964325, -74.900996],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 21064334,
+          "resource_state": 2,
+          "name": "El Pulpo (Retorno-Puente)",
+          "activity_type": "Ride",
+          "distance": 1652.9,
+          "average_grade": 1.7,
+          "maximum_grade": 6.1,
+          "elevation_high": 89.6,
+          "elevation_low": 61.2,
+          "start_latlng": [10.925329, -74.888135],
+          "end_latlng": [10.91797, -74.875851],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": null,
+          "country": null,
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 22761567,
+          "resource_state": 2,
+          "name": "speed max loop via 40 ",
+          "activity_type": "Ride",
+          "distance": 714.9,
+          "average_grade": -0.9,
+          "maximum_grade": 1.6,
+          "elevation_high": -3.8,
+          "elevation_low": -11.4,
+          "start_latlng": [11.008105, -74.790267],
+          "end_latlng": [11.012607, -74.785635],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": "Barranquilla",
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 24303593,
+          "resource_state": 2,
+          "name": "La Curva De Jimmy ",
+          "activity_type": "Ride",
+          "distance": 597.3,
+          "average_grade": 4.1,
+          "maximum_grade": 10.5,
+          "elevation_high": 37.8,
+          "elevation_low": 12.8,
+          "start_latlng": [11.01782, -74.877176],
+          "end_latlng": [11.020614, -74.87311],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 29786384,
+          "resource_state": 2,
+          "name": "2km Gran Malecom REGRESO desde la Aleta hasta la Calle 72",
+          "activity_type": "Ride",
+          "distance": 2092.2,
+          "average_grade": 0.0,
+          "maximum_grade": 3.9,
+          "elevation_high": 8.0,
+          "elevation_low": 1.8,
+          "start_latlng": [10.998737, -74.772924],
+          "end_latlng": [11.012698, -74.785497],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": "Barranquilla",
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 31432623,
+          "resource_state": 2,
+          "name": "Sprint 800 Mts",
+          "activity_type": "Ride",
+          "distance": 824.7,
+          "average_grade": -0.2,
+          "maximum_grade": 2.7,
+          "elevation_high": 7.6,
+          "elevation_low": 5.0,
+          "start_latlng": [11.004987, -74.879589],
+          "end_latlng": [11.011444, -74.875927],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 31462303,
+          "resource_state": 2,
+          "name": "Sprint 500 Mts",
+          "activity_type": "Ride",
+          "distance": 508.1,
+          "average_grade": 3.0,
+          "maximum_grade": 6.9,
+          "elevation_high": 70.2,
+          "elevation_low": 54.8,
+          "start_latlng": [10.925577, -74.888975],
+          "end_latlng": [10.924566, -74.884444],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 38152640,
+          "resource_state": 2,
+          "name": "1km",
+          "activity_type": "Ride",
+          "distance": 992.0,
+          "average_grade": 0.0,
+          "maximum_grade": 0.6,
+          "elevation_high": 6.9,
+          "elevation_low": 6.0,
+          "start_latlng": [11.03092, -74.85772],
+          "end_latlng": [11.03008, -74.84881],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 39356960,
+          "resource_state": 2,
+          "name": "Ida departamentales 2025",
+          "activity_type": "Ride",
+          "distance": 4882.0,
+          "average_grade": 0.3,
+          "maximum_grade": 3.9,
+          "elevation_high": 62.0,
+          "elevation_low": 38.2,
+          "start_latlng": [10.969747, -74.898455],
+          "end_latlng": [10.929696, -74.895084],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 39789589,
+          "resource_state": 2,
+          "name": "Remate carrera cl\u00e1sica integrada del caribe ",
+          "activity_type": "Ride",
+          "distance": 1868.1,
+          "average_grade": 1.8,
+          "maximum_grade": 5.8,
+          "elevation_high": 40.7,
+          "elevation_low": 6.9,
+          "start_latlng": [11.030813, -74.859796],
+          "end_latlng": [11.022048, -74.872669],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": null,
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        }
+      ]
+    },
+    "run": {
+      "athlete": {
+        "id": 152539968,
+        "username": null,
+        "resource_state": 2,
+        "firstname": "IRONMAN Latin",
+        "lastname": "America Admin",
+        "bio": null,
+        "city": "Tampa",
+        "state": "Florida",
+        "country": "United States",
+        "sex": "M",
+        "premium": true,
+        "summit": true,
+        "created_at": "2024-11-20T20:07:10Z",
+        "updated_at": "2026-05-30T00:35:25Z",
+        "badge_type_id": 1,
+        "profile_medium": "avatar/athlete/medium.png",
+        "profile": "avatar/athlete/large.png",
+        "friend": null,
+        "follower": null
+      },
+      "description": "",
+      "distance": 21153.778697945523,
+      "elevation_gain": 491.29,
+      "id": 3428234552341610396,
+      "id_str": "3428234552341610396",
+      "map": {
+        "id": "r3428234552341610396",
+        "summary_polyline": "k~fbAhpngMi@bEqVnT}OvSvOuSpVsTC{CbS_T|Gf@dAcAbAkGrFaJlh@oi@qh@xi@kFtIiA|GmA~@qGe@cSvSFvCuVpTyOrSvOsSpV{TCsCbS_T|Gf@dAcAx@qF|FyJph@oi@uh@vi@aFlIsAdHeA`AyGg@cSvSFvCqVnT}OvSdUkYzPsNBeDbS_T|Gf@dAcAx@qF|FyJnh@qi@mh@ri@sFlJmAlGy@x@_Ha@cSvSFvCqVnT}OvSvGoJ{AdA",
+        "resource_state": 3,
+        "polyline": "k~fbAhpngMq@~@FbCsQlOcAjAyAtAo@x@cJfNAEgCzB|BqBlAcBjI_MtAoArA}AfQeOC{CbS_T|Gf@dAcA\\w@T_DNs@xBsDxBmDbLwKh[w\\aFzF?AkIvIkFxFwIrI_ExDkFtIOr@Q`Dg@fAmA~@qGe@cSvSFvCaQ~NsBzB_At@eI|LcArAoC`C~BwBvK{O~B}Br@{@zO}M`@c@CsCbS_T|Gf@dAcA\\m@NaBJaBd@eAvEsHnHeHdS}SzJkK_FpFsWlXcG|F}@x@aFlIYz@A|@WbB_@fAeA`AyGg@cSvSFvCaQ~NoDnDiI~LkAzAgCzBtBqBlBgCtH{KjDuD?@zPuNBeDbS_T|Gf@dAcA\\w@ZyDd@eAvEsHbLyKnN}NzJ{K^]iCxCoRlSsPjPsFlJ_@xDm@rAy@x@_Ha@cSvSFvCaQ~NoDnDuKzOgCzBtBqBdDuECg@cAv@WL"
+      },
+      "map_urls": {
+        "url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/Q5LGBJMLRTXDPL4DPIUKKZLBOW2UD7HLPY2L7FAAD2CKNC66XGWCADRRKS6ZO64CTLDZSIMSL2YFM2F3YJHNIXSPBBU5ATREK5QOHNQ=",
+        "retina_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/SC7IC2CXM72Y7PSTW47OPJV5EIITSZ2KV4B3Y7O2X3HBR7JMF34BS3HDO66FVYY43ZQPQYNROC6NRUYIOJGHHQ4HAFDZZNAV4YAX47Y=",
+        "light_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/SC7IC2CXM72Y7PSTW47OPJV5EIITSZ2KV4B3Y7O2X3HBR7JMF34BS3HDO66FVYY43ZQPQYNROC6NRUYIOJGHHQ4HAFDZZNAV4YAX47Y=",
+        "dark_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/6PDU5PQR7QWOMLDZCMFVOP7TUMMHADWNTRMGQEVNAQPZPKYWXFAYDBEVXJIMOP4VWQZQVWYYR26RTUQTTZIHEPY3WVDIMYIGYTMI4YY="
+      },
+      "name": "IRONMAN 70.3 Barranquilla_Run",
+      "private": false,
+      "resource_state": 3,
+      "starred": true,
+      "sub_type": 1,
+      "created_at": "2025-11-25T05:03:02Z",
+      "updated_at": "2026-05-31T17:59:00Z",
+      "timestamp": 1764046982,
+      "type": 2,
+      "estimated_moving_time": 7312,
+      "waypoints": [],
+      "segments": [
+        {
+          "id": 36462375,
+          "resource_state": 2,
+          "name": "MALECON -VIA 40 CON CALLE 72",
+          "activity_type": "Run",
+          "distance": 1850.4,
+          "average_grade": -0.0,
+          "maximum_grade": 1.3,
+          "elevation_high": 2.9,
+          "elevation_low": 2.0,
+          "start_latlng": [11.023981, -74.797816],
+          "end_latlng": [11.012604, -74.785772],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": "Localidad Norte - Centro Hist\u00f3rico",
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        },
+        {
+          "id": 36462414,
+          "resource_state": 2,
+          "name": "ENTRADA MALECON LLEGADA HACIA LA META",
+          "activity_type": "Run",
+          "distance": 1636.0,
+          "average_grade": 0.0,
+          "maximum_grade": 1.4,
+          "elevation_high": 2.8,
+          "elevation_low": 2.0,
+          "start_latlng": [11.012511, -74.785715],
+          "end_latlng": [11.022734, -74.796114],
+          "elevation_profile": null,
+          "elevation_profiles": null,
+          "climb_category": 0,
+          "city": "Localidad Norte - Centro Hist\u00f3rico",
+          "state": "Atl\u00e1ntico",
+          "country": "Colombia",
+          "private": false,
+          "hazardous": false,
+          "starred": false
+        }
+      ]
+    }
+  },
+  "plan": {
+    "generated_at": "2026-06-02T15:00:00Z",
+    "race_strategy": {
+      "approach": "conservative_start",
+      "notes": "Nado controlado para llegar a la bici con reservas. Bici gestionada por potencia (155–170W) priorizando conservar piernas en las subidas puntuales. Run con salida paciente (4:20–4:25/km los primeros 3–5 km) y progresión hacia 4:10–4:15/km en el bloque central. El limitador competitivo es el run off the bike — toda la estrategia de bici está al servicio de poder sostener ese pace en carrera."
+    },
+    "legs": [
+      {
+        "discipline": "swim",
+        "target_time_min": 30,
+        "pace": { "value": 1.57, "unit": "min/100m" },
+        "power": { "target_watts": null, "range": null },
+        "strategy": "even",
+        "hr_zone": { "target": 2, "max_bpm": 150 },
+        "segments": [
+          {
+            "name": "Largada – primer giro",
+            "distance_label": "0–800m",
+            "notes": "Salida controlada, evitar contacto innecesario. No superar zona 3 en los primeros 400m."
+          },
+          {
+            "name": "Giro – salida al agua",
+            "distance_label": "800–1910m",
+            "notes": "Mantener pace constante. Sighting cada 8–10 brazadas. Orientación hacia boyas de salida."
+          }
+        ]
+      },
+      {
+        "discipline": "t1",
+        "target_time_min": 3,
+        "checklist": [
+          "Quitar gafas y gorra de nado al salir del agua",
+          "Ponerse casco ANTES de tocar la bici",
+          "Calcetines si se usan, zapatos, gafas de sol",
+          "200ml agua o isotónica en T1",
+          "Salir caminando rápido hasta la línea de montaje"
+        ]
+      },
+      {
+        "discipline": "bike",
+        "target_time_min": 172,
+        "pace": { "value": 31.5, "unit": "km/h" },
+        "power": { "target_watts": 162, "range": "155-175" },
+        "strategy": "even",
+        "hr_zone": { "target": 3, "max_bpm": 160 },
+        "segments": [
+          {
+            "name": "Playa - Las Flores",
+            "distance_label": "km 0–3.7",
+            "notes": "Warm-up en bici. Asentar ritmo. FC ≤145 bpm. Primera ingesta a los 20 min."
+          },
+          {
+            "name": "Sector llano costero",
+            "distance_label": "km 3.7–20",
+            "notes": "Potencia objetivo 155–165W. Cadencia 85–90rpm. Aprovechar cualquier viento de cola."
+          },
+          {
+            "name": "Malambo vía nueva",
+            "distance_label": "km ~35–41.5",
+            "notes": "Bajada neta: recuperar FC, no frenar, no empujar potencia innecesaria. Hidratación."
+          },
+          {
+            "name": "La Ballena Willy",
+            "distance_label": "segmento 1.6 km",
+            "notes": "Subida moderada 1–4.7%. Cadencia ≥80rpm. Potencia máx 175W."
+          },
+          {
+            "name": "El Pulpo (Retorno-Puente)",
+            "distance_label": "segmento 1.7 km",
+            "notes": "Sector más duro del curso: max 6.1%. Mantener cadencia alta, no 'pisar' el pedal. Clave no superar 180W."
+          },
+          {
+            "name": "La Curva de Jimmy",
+            "distance_label": "segmento 0.6 km",
+            "notes": "Rampa puntual hasta 10.5%. Aceleración breve antes de la curva. Pedalear limpio en la cima."
+          },
+          {
+            "name": "Retorno Gran Malecón",
+            "distance_label": "km ~80–90",
+            "notes": "Tramo final plano. Aumentar ritmo progresivo. Comer último gel a km 80. Bajar la intensidad los últimos 3 km para preparar T2."
+          }
+        ]
+      },
+      {
+        "discipline": "t2",
+        "target_time_min": 2,
+        "checklist": [
+          "Bajar velocidad antes del área de rack",
+          "Desabrochar casco DESPUÉS de dejar la bici",
+          "Cambiar a zapatillas de run",
+          "Ajustar número de carrera en cinturón",
+          "Tomar gel para primeros km de run",
+          "Salir corriendo"
+        ]
+      },
+      {
+        "discipline": "run",
+        "target_time_min": 90,
+        "pace": { "value": 4.25, "unit": "min/km" },
+        "power": { "target_watts": null, "range": null },
+        "strategy": "negative_split",
+        "hr_zone": { "target": 3, "max_bpm": 175 },
+        "segments": [
+          {
+            "name": "Km 0–5 (off the bike)",
+            "distance_label": "0–5 km",
+            "notes": "Salida a 4:20–4:25/km. Dejar que las piernas se adapten. FC como guía principal, no pace. No caer en la trampa del entusiasmo inicial."
+          },
+          {
+            "name": "Bloque central",
+            "distance_label": "km 5–15",
+            "notes": "Pace objetivo de clasificación: 4:10–4:15/km. Cadencia alta (≥178 spm). Gel a los km 5 y 10. Hidratación en cada puesto."
+          },
+          {
+            "name": "Malecón – remate",
+            "distance_label": "km 15–21.2",
+            "notes": "Vaciar el tanque. Último gel a km 16. Apretar cadencia en el Malecón (terreno plano ideal). Entrada a meta: sprint final."
+          },
+          {
+            "name": "MALECON-VIA 40 CON CALLE 72",
+            "distance_label": "1.85 km",
+            "notes": "Tramo recto plano. Cadencia máxima. Último empuje."
+          },
+          {
+            "name": "ENTRADA MALECON LLEGADA HACIA LA META",
+            "distance_label": "1.63 km",
+            "notes": "Meta a la vista. Ritmo máximo sostenible. Finish line."
+          }
+        ]
+      }
+    ],
+    "nutrition": {
+      "pre_race": [
+        {
+          "timing": "Noche anterior (D-1)",
+          "item": "Pasta o arroz + pollo + pan. Sin grasas saturadas ni fibra alta.",
+          "calories": 800,
+          "carbs_g": 140,
+          "fluid_ml": 600
+        },
+        {
+          "timing": "3 horas antes de la salida",
+          "item": "Avena + plátano + miel + café (si habitual)",
+          "calories": 600,
+          "carbs_g": 110,
+          "fluid_ml": 400
+        },
+        {
+          "timing": "90 min antes",
+          "item": "1 gel de carbohidratos + agua",
+          "calories": 100,
+          "carbs_g": 25,
+          "fluid_ml": 300
+        },
+        {
+          "timing": "30 min antes",
+          "item": "Bebida deportiva isotónica",
+          "calories": 50,
+          "carbs_g": 12,
+          "fluid_ml": 200
+        },
+        {
+          "timing": "15 min antes",
+          "item": "1 gel de cafeína 100mg (solo si entrenado con cafeína)",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 0
+        }
+      ],
+      "during_race": [
+        {
+          "timing": "T1",
+          "item": "Agua o isotónica",
+          "calories": 0,
+          "carbs_g": 0,
+          "fluid_ml": 200
+        },
+        {
+          "timing": "Bici km 20 (~35 min carrera)",
+          "item": "1 gel estándar + bidón isotónica",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 500
+        },
+        {
+          "timing": "Bici km 40 (~75 min carrera)",
+          "item": "1 barra de dátil/arroz o gel + agua",
+          "calories": 120,
+          "carbs_g": 28,
+          "fluid_ml": 400
+        },
+        {
+          "timing": "Bici km 60 (~115 min carrera)",
+          "item": "1 gel con cafeína 100mg + isotónica",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 400
+        },
+        {
+          "timing": "Bici km 80 (~150 min carrera)",
+          "item": "1 gel estándar + agua",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 400
+        },
+        {
+          "timing": "Run km 5 (~25 min run)",
+          "item": "1 gel estándar + agua en puesto",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 200
+        },
+        {
+          "timing": "Run km 10 (~45 min run)",
+          "item": "1 gel con cafeína 75mg + agua",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 200
+        },
+        {
+          "timing": "Run km 16 (~68 min run)",
+          "item": "1 gel final + agua",
+          "calories": 100,
+          "carbs_g": 22,
+          "fluid_ml": 200
+        },
+        {
+          "timing": "Puestos de agua run (cada ~2 km)",
+          "item": "200ml agua en cada puesto disponible",
+          "calories": 0,
+          "carbs_g": 0,
+          "fluid_ml": 2000
+        }
+      ],
+      "totals": {
+        "calories": 1820,
+        "carbs_g": 401,
+        "fluid_ml": 5100,
+        "carbs_per_hour_g": 72
+      }
+    },
+    "gear_checklist": [
+      {
+        "category": "Natación",
+        "items": [
+          "Traje de neopreno (verificar temperatura del agua — regla IRONMAN ≤24.5°C para wetsuit obligatorio)",
+          "Gafas de natación (+ par de repuesto en transición)",
+          "Gorra de carrera (provista por organización)",
+          "Tapones de oídos (opcional)"
+        ]
+      },
+      {
+        "category": "Ciclismo",
+        "items": [
+          "Road bike con clip-on aerobars (gear b12783150)",
+          "Casco certificado triatlón",
+          "Gafas de sol",
+          "Zapatillas de ciclismo con calas",
+          "2 bidones de 500ml (isotónica pre-mezclada)",
+          "CO2 x2 + parches + desmontables",
+          "Multiherramienta",
+          "Número de bici (provisto)",
+          "Bolsa de sillín con kit de pinchazos"
+        ]
+      },
+      {
+        "category": "Carrera a pie",
+        "items": [
+          "Zapatillas de run entrenadas (gear g13970535)",
+          "Gorra o visera (calor Barranquilla ~33°C)",
+          "Cinturón de número con número de carrera",
+          "Medias de compresión (opcional)",
+          "Gel extra en bolsillo del tri-suit"
+        ]
+      },
+      {
+        "category": "Tecnología",
+        "items": [
+          "Reloj GPS configurado en modo triatlón",
+          "Sensor de potencia calibrado",
+          "Alertas por potencia (175W máx) y pace (4:05/km mín run)",
+          "HR máx alert en 175 bpm (run)"
+        ]
+      },
+      {
+        "category": "Nutrición race day",
+        "items": [
+          "7 geles (5 estándar + 2 con cafeína — marcas entrenadas)",
+          "1 barra sólida para bici km 40",
+          "Isotónica pre-mezclada en bidones",
+          "Sales/electrolitos en pastilla (1 cada 45 min bici si calor extremo)",
+          "Gel en transición T2"
+        ]
+      },
+      {
+        "category": "Miscelánea y comodidad",
+        "items": [
+          "Vaselina / crema antirroces (muslos, axilas, cuello neopreno)",
+          "Bloqueador solar SPF50+ (aplicar en T1 antes de bici)",
+          "Bolsas de transición etiquetadas con nombre",
+          "Chip de cronometraje (provisto en inscripción)",
+          "Documentación e inscripción impresa",
+          "Cambio de ropa post-carrera"
+        ]
+      }
+    ]
+  }
+}

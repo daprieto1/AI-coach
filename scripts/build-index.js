@@ -21,8 +21,17 @@ const files = fs.readdirSync(dataDir)
   .filter(f => f.endsWith('.json') && f !== 'index.json')
   .sort();
 
-const index = { files, generated_at: new Date().toISOString() };
+const contestsDir = path.join(dataDir, 'contests');
+let contests = [];
+if (fs.existsSync(contestsDir)) {
+  contests = fs.readdirSync(contestsDir)
+    .filter(f => f.endsWith('.json'))
+    .sort();
+}
+
+const index = { files, contests, generated_at: new Date().toISOString() };
 fs.writeFileSync(indexPath, JSON.stringify(index, null, 2));
 
-console.log(`✓ index.json generado con ${files.length} archivo(s):`);
+console.log(`✓ index.json generado con ${files.length} semana(s) y ${contests.length} competencia(s):`);
 files.forEach(f => console.log('  -', f));
+contests.forEach(f => console.log('  - contests/', f));

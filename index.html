@@ -23,6 +23,13 @@
       </div>
     </header>
 
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="dashboard" onclick="App.switchTab('dashboard')">Dashboard</button>
+      <button class="tab-btn" data-tab="contests" onclick="App.switchTab('contests')">Competencias</button>
+    </nav>
+
+    <div id="tab-dashboard" class="tab-panel">
+
     <div class="server-hint" id="server-hint"></div>
 
     <div id="no-data" class="empty-state" style="display:none">
@@ -102,11 +109,20 @@
       </div>
 
     </main>
+
+    </div><!-- /tab-dashboard -->
+
+    <div id="tab-contests" class="tab-panel" style="display:none">
+      <div id="contests-list"></div>
+      <div id="contest-detail" style="display:none"></div>
+    </div>
+
   </div>
 
   <script src="js/analytics.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/ui.js"></script>
+  <script src="js/contests.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

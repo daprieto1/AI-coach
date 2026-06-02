@@ -16,7 +16,7 @@ import https from "https";
 
 // ─── CONFIG ──────────────────────────────────────────────────────────────────
 
-const ACCESS_TOKEN = ""; // ← paste your Strava access token
+const ACCESS_TOKEN = "6d2ed4c39c922dc5aa57b31be87ed2660978f0f8"; // ← paste your Strava access token
 
 // ─── DATE HELPERS ─────────────────────────────────────────────────────────────
 
