@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Temporada — Diego</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+
+    <header class="top-bar">
+      <div class="title-block">
+        <h1>Panel de temporada</h1>
+        <p id="weeks-count">Cargando semanas...</p>
+      </div>
+      <div class="btn-row">
+        <button id="refresh-btn" onclick="loadAllWeeks()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"/></svg>
+          Recargar datos
+        </button>
+      </div>
+    </header>
+
+    <div class="server-hint" id="server-hint"></div>
+
+    <div id="no-data" class="empty-state" style="display:none">
+      <div class="empty-icon">📂</div>
+      <h2>No se encontraron semanas</h2>
+      <p>Coloca los archivos JSON de Strava en la carpeta <code>data/</code> y haz clic en "Recargar datos".</p>
+      <p class="hint">Cada archivo debe seguir el formato <code>strava_YYYY-MM-DD_YYYY-MM-DD.json</code></p>
+    </div>
+
+    <main id="main-content" style="display:none">
+
+      <section class="weeks-section">
+        <p class="section-label">Semanas cargadas</p>
+        <div id="weeks-list" class="weeks-list"></div>
+      </section>
+
+      <hr class="divider">
+
+      <section id="week-detail">
+        <p class="section-label" id="week-detail-title">Semana seleccionada</p>
+
+        <div class="metric-row" id="summary-cards"></div>
+
+        <div class="disc-grid" id="disc-grid"></div>
+
+        <div id="alerts-section"></div>
+      </section>
+
+      <div id="trends-section" style="display:none">
+        <hr class="divider">
+        <p class="section-label">Tendencia de temporada</p>
+
+        <div class="legend-row">
+          <span><span class="legend-dot" style="background:#185FA5"></span>CTL (forma crónica)</span>
+          <span><span class="legend-dot" style="background:#A32D2D"></span>ATL (fatiga aguda)</span>
+          <span><span class="legend-dot" style="background:#2d7a3a"></span>TSB (balance de forma)</span>
+        </div>
+        <div class="chart-wrap"><canvas id="trendChart" role="img" aria-label="CTL, ATL y TSB por semana">Tendencia de forma física a lo largo de la temporada.</canvas></div>
+
+        <div class="two-col">
+          <div>
+            <p class="section-label" style="margin-bottom:8px">Volumen semanal (km)</p>
+            <div class="legend-row">
+              <span><span class="legend-dot" style="background:#185FA5"></span>Nado</span>
+              <span><span class="legend-dot" style="background:#2d7a3a"></span>Bici</span>
+              <span><span class="legend-dot" style="background:#c47a10"></span>Run</span>
+            </div>
+            <div class="chart-wrap-sm"><canvas id="volChart" role="img" aria-label="Volumen semanal por disciplina">Volumen por disciplina semana a semana.</canvas></div>
+          </div>
+          <div>
+            <p class="section-label" style="margin-bottom:8px">Suffer score semanal</p>
+            <div class="legend-row">
+              <span><span class="legend-dot" style="background:#7a7a7a"></span>Suffer score</span>
+            </div>
+            <div class="chart-wrap-sm"><canvas id="sufferChart" role="img" aria-label="Suffer score por semana">Suffer score total por semana.</canvas></div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <p class="section-label" style="margin-bottom:8px">Pace de carrera (min/km)</p>
+            <div class="legend-row">
+              <span><span class="legend-dot" style="background:#c47a10"></span>Pace promedio</span>
+              <span><span class="legend-dot" style="background:#A32D2D;opacity:0.5"></span>Objetivo 4:10</span>
+            </div>
+            <div class="chart-wrap-sm"><canvas id="paceChart" role="img" aria-label="Pace de carrera por semana">Evolución del pace de carrera.</canvas></div>
+          </div>
+          <div>
+            <p class="section-label" style="margin-bottom:8px">Volumen de natación (km)</p>
+            <div class="legend-row">
+              <span><span class="legend-dot" style="background:#185FA5"></span>km nadados</span>
+              <span><span class="legend-dot" style="background:#185FA5;opacity:0.3"></span>Objetivo 10 km</span>
+            </div>
+            <div class="chart-wrap-sm"><canvas id="swimChart" role="img" aria-label="Volumen de natación por semana">Evolución del volumen de natación.</canvas></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/analytics.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

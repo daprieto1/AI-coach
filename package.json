@@ -1,0 +1,12 @@
+{
+  "name": "triathlon-dashboard",
+  "version": "1.0.0",
+  "description": "Panel de control de temporada de triatlón — Diego",
+  "scripts": {
+    "dev": "npx serve . --listen 3000",
+    "build-index": "node scripts/build-index.js",
+    "start": "npm run build-index && npm run dev"
+  },
+  "keywords": ["triathlon", "strava", "training"],
+  "author": "Diego Prieto Torres"
+}
